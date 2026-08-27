@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diyuu ❤️ My Forever</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="hearts"></div>
+
+  <nav>
+    <div class="logo">K ❤️ Diyuu</div>
+    <a href="#home">Home</a>
+    <a href="#love">Our Love</a>
+    <a href="#countdown">Countdown</a>
+    <a href="#music">Music</a>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">A little website made with all my heart</p>
+      <h1>My Beautiful <span>Diyuu</span> 💕</h1>
+      <p class="hero-subtitle">
+        You are not just a beautiful part of my life — you are the reason
+        so many ordinary moments feel magical.
+      </p>
+      <a class="btn" href="#love">Read My Heart 💌</a>
+    </div>
+
+    <div class="photo-frame">
+      <img src="images/diyuu.jpg" alt="Diyuu's photo"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="photo-placeholder">
+        <div>📸</div>
+        <strong>Add Diyuu's Photo</strong>
+        <small>Save her photo as <b>images/diyuu.jpg</b></small>
+      </div>
+      <div class="photo-heart">♥</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="poster-section">
+      <p class="section-tag">Made especially for her</p>
+      <h2>Our Little Love Poster 💖</h2>
+      <div class="poster-wrap">
+        <img src="images/diyuu-poster.png" alt="Romantic love poster for Diyuu and Krish">
+      </div>
+    </section>
+    <section id="love" class="love-section">
+      <p class="section-tag">To the girl who has my heart</p>
+      <h2>Dear Diyuu, 🌹</h2>
+
+      <div class="letter">
+        <p>
+          Diyuu, there is something about you that words can never completely
+          explain. You have this beautiful way of making my heart feel lighter
+          just by being around. Your smile is the kind of smile that can turn a
+          boring day into my favorite day, and your eyes have a way of making
+          me forget whatever I was worried about.
+        </p>
+        <p>
+          I love the little things about you — your cute expressions, your
+          laugh, the way you talk, the way you make moments special without
+          even trying. You are beautiful, but what makes you truly unforgettable
+          is the beautiful person you are inside.
+        </p>
+        <p>
+          If I could give you one thing, I would give you the ability to see
+          yourself through my eyes for just one minute. Then you would finally
+          understand why I think you are so gorgeous, precious, adorable and
+          completely one-of-a-kind. ❤️
+        </p>
+        <p class="signature">— With all my love, Krish ❤️</p>
+      </div>
+    </section>
+
+    <section class="reasons">
+      <h2>Things I Adore About You ✨</h2>
+      <div class="cards">
+        <article><span>🥰</span><h3>Your Cuteness</h3><p>Honestly, Diyuu, being this cute should be illegal.</p></article>
+        <article><span>🌸</span><h3>Your Smile</h3><p>Your smile is my favorite little piece of happiness.</p></article>
+        <article><span>👀</span><h3>Your Eyes</h3><p>I could get lost in them and happily forget the world.</p></article>
+        <article><span>💗</span><h3>Your Heart</h3><p>Your kindness makes your beauty even more special.</p></article>
+      </div>
+    </section>
+
+    <section id="countdown" class="countdown-section">
+      <p class="section-tag">Counting every second</p>
+      <h2>Until Our Next Special Day 💞</h2>
+      <p class="countdown-note">
+        The date is easy to change in <b>script.js</b>.
+      </p>
+      <div id="countdown" class="timer">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p id="countdownMessage"></p>
+    </section>
+
+    <section id="music" class="music-section">
+      <div class="music-card">
+        <div class="music-icon">🎵</div>
+        <div>
+          <p class="section-tag">Our little soundtrack</p>
+          <h2>A Song For Diyuu 💕</h2>
+          <p>
+            Put your favorite romantic song in the <b>music</b> folder and name
+            it <b>romantic.mp3</b>. Then press play below.
+          </p>
+          <audio id="loveSong" controls>
+            <source src="music/romantic.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="promise-inner">
+        <span>💍</span>
+        <h2>My Little Promise</h2>
+        <p>
+          No matter how busy life gets, I hope we always find reasons to laugh,
+          silly things to talk about, and beautiful memories to make together.
+          Diyuu, you are one of my favorite chapters — and I hope our story
+          keeps getting better and better. ❤️
+        </p>
+        <button onclick="showLove()">One More Thing 💝</button>
+        <p id="secret"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Made especially for Diyuu by Krish ❤️<br>
+    <small>Two hearts, one beautiful story.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
